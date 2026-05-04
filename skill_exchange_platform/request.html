@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillSwap - Request Exchange</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<main>
+
+    <section>
+
+        <!-- Heading -->
+        <h1>Request Skill Exchange</h1>
+        <p>Send a request to connect with another user</p>
+
+        <!-- FORM -->
+        <form id="requestForm">
+
+            <!-- SELECT USER -->
+            <div>
+    <label>Selected User</label>
+    <p id="selected-user">Loading...</p>
+</div>
+
+            <!-- SKILL YOU WANT -->
+            <fieldset>
+                <legend>Skill You Want</legend>
+
+                <div>
+                    <label for="requested-skill">Skill</label>
+                    <input type="text" id="requested-skill" placeholder="e.g. Python">
+                </div>
+
+                <div>
+                    <label for="requested-level">Level</label>
+                    <select id="requested-level">
+                        <option>Beginner</option>
+                        <option>Intermediate</option>
+                        <option>Advanced</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <!-- SKILL YOU OFFER -->
+            <fieldset>
+                <legend>Skill You Offer</legend>
+
+                <div>
+                    <label for="offered-skill">Skill</label>
+                    <input type="text" id="offered-skill" placeholder="e.g. Web Development">
+                </div>
+
+                <div>
+                    <label for="offered-level">Level</label>
+                    <select id="offered-level">
+                        <option>Beginner</option>
+                        <option>Intermediate</option>
+                        <option>Advanced</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <!-- MESSAGE -->
+            <div>
+                <label for="message">Message</label>
+                <textarea id="message" rows="3" placeholder="Write a message..."></textarea>
+            </div>
+
+            <!-- BUTTON -->
+            <button type="submit">Send Request</button>
+
+        </form>
+
+        <!-- NAVIGATION -->
+        <div style="margin-top:15px; text-align:center;">
+            <a href="search.html">Back to Search</a>
+        </div>
+<div style="text-align:right; padding:10px;">
+    <button onclick="logout()">Logout</button>
+</div>
+    </section>
+
+</main>
+
+<!-- JS -->
+<script src="js/script.js"></script>
+
+</body>
+</html>

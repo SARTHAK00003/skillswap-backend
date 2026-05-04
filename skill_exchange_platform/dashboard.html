@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillSwap - Dashboard</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<main>
+   
+    <section>
+        <!-- Heading -->
+         <div style="text-align:right; margin-bottom:10px;">
+    <a href="viewRequests.html">📩 View Requests</a>
+</div>
+        <h1>My Skills</h1>
+        <p>Add the skills you offer and want</p>
+
+        <!-- FORM -->
+        <form id="skillForm">
+
+            <!-- SKILLS YOU OFFER -->
+            <fieldset>
+                <legend>Skills You Offer</legend>
+
+                <div>
+                    <label for="offer-skill">Skill</label>
+                    <input type="text" id="offer-skill" placeholder="e.g. Web Development" required>
+                </div>
+
+                <div>
+                    <label for="offer-level">Level</label>
+                    <select id="offer-level">
+                        <option>Beginner</option>
+                        <option>Intermediate</option>
+                        <option>Advanced</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <!-- SKILLS YOU WANT -->
+            <fieldset>
+                <legend>Skills You Want</legend>
+
+                <div>
+                    <label for="want-skill">Skill</label>
+                    <input type="text" id="want-skill" placeholder="e.g. Guitar" required>
+                </div>
+
+                <div>
+                    <label for="want-level">Level</label>
+                    <select id="want-level">
+                        <option>Beginner</option>
+                        <option>Intermediate</option>
+                        <option>Advanced</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <!-- BUTTON -->
+            <button type="submit">Save Skills</button>
+
+        </form>
+
+        <!-- NAVIGATION -->
+        <div style="margin-top:15px; text-align:center;">
+            <a href="search.html">Go to Search</a>
+        </div>
+<div style="text-align:right;">
+    <button onclick="logout()">Logout</button>
+</div>
+    </section>
+
+</main>
+
+<!-- JS -->
+<script src="js/script.js"></script>
+
+</body>
+</html>

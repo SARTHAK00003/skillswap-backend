@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillSwap - Search</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<main>
+    <!-- SEARCH BOX -->
+    <section>
+      
+    <div style="text-align:right; margin-bottom:10px;">
+    <a href="viewRequests.html">📩 View Requests</a>
+</div>
+        <h1>Search Skills</h1>
+
+        <form>
+
+            <div>
+                <label for="search-skill">Skill</label>
+                <input type="text" id="search-skill" placeholder="e.g. Java, Guitar" required>
+            </div>
+
+            <div>
+                <label for="search-type">Type</label>
+                <select id="search-type">
+                    <option value="offer">Users Offering Skill</option>
+                    <option value="want">Users Wanting Skill</option>
+                </select>
+            </div>
+
+            <button type="submit">Search</button>
+    <div style="text-align:right; padding:10px;">
+    <button onclick="logout()">Logout</button>
+</div> 
+        </form>
+
+    </section>
+
+<!-- RESULTS -->
+<section class="results">
+
+    <h1>Search Results</h1>
+
+    <!-- 🔥 DYNAMIC RESULTS WILL COME HERE -->
+    <div id="results"></div>
+  
+</section>
+
+</main>
+
+<!-- NAVIGATION LINKS -->
+<div style="text-align:center; margin-top:20px;">
+    <a href="index.html">Home</a> |
+    <a href="dashboard.html">Add Skills</a>
+</div>
+
+<!-- JS -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
